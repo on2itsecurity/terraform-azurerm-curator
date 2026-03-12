@@ -1,6 +1,6 @@
 # AUXO Curator -- Azure VM Module
 
-Terraform/OpenTofu module for deploying an [AUXO Curator](https://www.on2it.net/auxo-curator) appliance on Microsoft Azure. This module creates a Curator VM with a hardened network security group, virtual network, and public IP.
+Terraform/OpenTofu module for deploying an AUXO Curator appliance on Microsoft Azure. This module creates a Curator VM with a hardened network security group, virtual network, and public IP.
 
 ## Prerequisites
 
