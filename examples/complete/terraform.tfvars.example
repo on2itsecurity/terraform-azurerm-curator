@@ -1,0 +1,16 @@
+subscription_id     = "00000000-0000-0000-0000-000000000000"
+location            = "westeurope"
+resource_group_name = "rg-curator"
+vm_name             = "vm-curator"
+
+# Obtain from the AUXO Portal (https://soc.on2it.net)
+auth_code = "REPLACE_WITH_CURATOR_AUTH_CODE"
+
+# Restrict inbound access to your management network
+nsg_allow_ips = ["203.0.113.0/24"]
+
+tags = {
+  Project     = "AUXO Curator"
+  Environment = "production"
+  ManagedBy   = "Terraform"
+}
