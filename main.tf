@@ -148,6 +148,11 @@ resource "azurerm_network_interface_security_group_association" "this" {
 }
 
 # Curator VM
+resource "tls_private_key" "this" {
+  algorithm = "RSA"
+  rsa_bits  = 4096
+}
+
 resource "azurerm_linux_virtual_machine" "this" {
   name                = var.vm_name
   location            = azurerm_resource_group.this.location
@@ -156,6 +161,14 @@ resource "azurerm_linux_virtual_machine" "this" {
     azurerm_network_interface.this.id
   ]
   size = var.vm_size
+
+  admin_username                  = "azureadmin"
+  disable_password_authentication = true
+
+  admin_ssh_key {
+    username   = "azureadmin"
+    public_key = tls_private_key.this.public_key_openssh
+  }
 
   plan {
     name      = "auxo-curator"

@@ -18,5 +18,5 @@ module "curator" {
   source  = "on2itsecurity/curator/azurerm"
   version = "~> 1.0"
 
-  auth_code           = var.auth_code
+  auth_code = var.auth_code
 }
