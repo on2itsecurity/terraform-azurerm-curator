@@ -42,7 +42,7 @@ module "curator" {
 | subnet_name           | Name of the subnet                                                 | `string`       | `"snet-curator"`        | no       |
 | subnet_address_prefix | Address prefix for the subnet                                      | `string`       | `"10.10.1.0/24"`        | no       |
 | vm_name               | Name of the Curator virtual machine                                | `string`       | `"vm-curator"`          | no       |
-| vm_size               | Azure VM size for the Curator instance                             | `string`       | `"Standard_DS3_v2"`     | no       |
+| vm_size               | Azure VM size for the Curator instance                             | `string`       | `"Standard_D4s_v5"`     | no       |
 | private_ip_address    | Static private IP address for the VM                               | `string`       | `"10.10.1.10"`          | no       |
 | nic_suffix            | Suffix for the network interface name                              | `string`       | `"eth0"`                | no       |
 | nsg_name              | Name of the network security group                                 | `string`       | `"nsg-curator"`         | no       |
@@ -78,8 +78,8 @@ The ON2IT platform range (185.46.232.0/22) is always included in the inbound all
 
 ## Examples
 
-- [Basic](./examples/basic) -- Minimal deployment with required variables only
-- [Complete](./examples/complete) -- Full deployment with all options
+- [Basic](https://github.com/on2itsecurity/terraform-azurerm-curator/tree/main/examples/basic) -- Minimal deployment with required variables only
+- [Complete](https://github.com/on2itsecurity/terraform-azurerm-curator/tree/main/examples/complete) -- Full deployment with all options
 
 ## License
 

@@ -51,7 +51,7 @@ variable "vm_name" {
 variable "vm_size" {
   description = "Azure VM size for the Curator instance"
   type        = string
-  default     = "Standard_DS3_v2"
+  default     = "Standard_D4s_v5"
 }
 
 variable "private_ip_address" {
